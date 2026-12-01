@@ -19,7 +19,7 @@ export default function EventsHero({
   const isPageAnchor = actionHref.startsWith('#');
 
   return (
-    <SplitSection imageWidth={745} image={intro?.image} priority>
+    <SplitSection imageWidth={745} images={intro?.images} priority>
       <div className={styles.content}>
         {intro?.heading && <h1 className={styles.title}>{intro.heading}</h1>}
         {intro?.description && (

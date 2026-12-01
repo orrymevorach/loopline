@@ -9,29 +9,11 @@
   gap: 70px;
 }
 
-.frame {
-  border: 1px solid variables.$black;
-  border-radius: 31px;
-  overflow: hidden;
-  position: relative;
-  width: var(--image-width, 100%);
-  max-width: 100%;
-}
-
-.image {
-  height: auto;
-  width: 100%;
-}
-
 @media screen and (max-width: variables.$tablet) {
   .section {
     align-items: stretch;
     flex-direction: column;
     gap: 40px;
     padding: 40px 20px;
-  }
-
-  .frame {
-    width: 100%;
   }
 }

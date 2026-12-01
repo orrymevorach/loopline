@@ -1,0 +1,79 @@
+@use '@variables' as variables;
+
+.frame {
+  border: 1px solid variables.$black;
+  border-radius: 31px;
+  overflow: hidden;
+  position: relative;
+  width: var(--image-width, 100%);
+  max-width: 100%;
+}
+
+.image {
+  height: auto;
+  width: 100%;
+}
+
+.slide {
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+// Every image after the first sits on top of it and is cropped to its shape.
+.stackedSlide {
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  position: absolute;
+}
+
+.activeSlide {
+  opacity: 1;
+}
+
+.dots {
+  align-items: center;
+  bottom: 24px;
+  display: flex;
+  gap: 5px;
+  position: absolute;
+  right: 30px;
+  z-index: 1;
+}
+
+.dot {
+  background: variables.$cream;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  height: 7px;
+  opacity: 0.85;
+  padding: 0;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+  width: 7px;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+.activeDot {
+  background: variables.$pink;
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+@media screen and (max-width: variables.$tablet) {
+  .frame {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: variables.$mobile) {
+  .dots {
+    bottom: 17px;
+    right: 20px;
+  }
+}

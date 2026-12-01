@@ -28,14 +28,23 @@
           "linkType": "Entry",
           "validations": [
             {
-              "linkContentType": ["carousel", "hoursOfOperation", "about", "funFacts", "galleryMenus", "galleryStaffMembers", "galleryEvents", "calendarImage", "pageIntro"]
+              "linkContentType": [
+                "carousel",
+                "hoursOfOperation",
+                "about",
+                "funFacts",
+                "galleryMenus",
+                "galleryStaffMembers",
+                "galleryEvents",
+                "calendarImage",
+                "pageIntro"
+              ]
             }
           ]
         }
       }
     ]
   },
-
   "button": {
     "id": "button",
     "name": "Button",
@@ -84,7 +93,6 @@
       }
     ]
   },
-
   "carouselSlide": {
     "id": "carouselSlide",
     "name": "Carousel Slide",
@@ -107,7 +115,32 @@
         "type": "RichText",
         "required": false,
         "localized": false,
-        "validations": [],
+        "validations": [
+          {
+            "enabledMarks": [
+              "bold",
+              "italic",
+              "underline"
+            ],
+            "message": "Only bold, italic and underline are allowed"
+          },
+          {
+            "enabledNodeTypes": [
+              "heading-1",
+              "heading-2",
+              "heading-3",
+              "ordered-list",
+              "unordered-list",
+              "blockquote",
+              "hr",
+              "hyperlink"
+            ],
+            "message": "Only headings 1 to 3, lists, quotes, dividers and links to URLs are allowed"
+          },
+          {
+            "nodes": {}
+          }
+        ],
         "disabled": false,
         "omitted": false
       },
@@ -120,7 +153,9 @@
         "localized": false,
         "validations": [
           {
-            "linkMimetypeGroup": ["image"]
+            "linkMimetypeGroup": [
+              "image"
+            ]
           }
         ],
         "disabled": false,
@@ -139,14 +174,15 @@
           "linkType": "Entry",
           "validations": [
             {
-              "linkContentType": ["button"]
+              "linkContentType": [
+                "button"
+              ]
             }
           ]
         }
       }
     ]
   },
-
   "carousel": {
     "id": "carousel",
     "name": "Carousel",
@@ -176,14 +212,15 @@
           "linkType": "Entry",
           "validations": [
             {
-              "linkContentType": ["carouselSlide"]
+              "linkContentType": [
+                "carouselSlide"
+              ]
             }
           ]
         }
       }
     ]
   },
-
   "hours": {
     "id": "hours",
     "name": "Hours",
@@ -216,7 +253,6 @@
       }
     ]
   },
-
   "hoursOfOperation": {
     "id": "hoursOfOperation",
     "name": "Hours Of Operation",
@@ -246,14 +282,15 @@
           "linkType": "Entry",
           "validations": [
             {
-              "linkContentType": ["hours"]
+              "linkContentType": [
+                "hours"
+              ]
             }
           ]
         }
       }
     ]
   },
-
   "about": {
     "id": "about",
     "name": "About",
@@ -275,7 +312,9 @@
         "localized": false,
         "validations": [
           {
-            "in": ["About Page Content"]
+            "in": [
+              "About Page Content"
+            ]
           }
         ],
         "disabled": false,
@@ -287,7 +326,32 @@
         "type": "RichText",
         "required": false,
         "localized": false,
-        "validations": [],
+        "validations": [
+          {
+            "enabledMarks": [
+              "bold",
+              "italic",
+              "underline"
+            ],
+            "message": "Only bold, italic and underline are allowed"
+          },
+          {
+            "enabledNodeTypes": [
+              "heading-1",
+              "heading-2",
+              "heading-3",
+              "ordered-list",
+              "unordered-list",
+              "blockquote",
+              "hr",
+              "hyperlink"
+            ],
+            "message": "Only headings 1 to 3, lists, quotes, dividers and links to URLs are allowed"
+          },
+          {
+            "nodes": {}
+          }
+        ],
         "disabled": false,
         "omitted": false
       },
@@ -300,15 +364,37 @@
         "localized": false,
         "validations": [
           {
-            "linkMimetypeGroup": ["image"]
+            "linkMimetypeGroup": [
+              "image"
+            ]
           }
         ],
-        "disabled": false,
+        "disabled": true,
         "omitted": false
+      },
+      {
+        "id": "images",
+        "name": "Images",
+        "type": "Array",
+        "required": true,
+        "localized": false,
+        "validations": [],
+        "disabled": false,
+        "omitted": false,
+        "items": {
+          "type": "Link",
+          "linkType": "Asset",
+          "validations": [
+            {
+              "linkMimetypeGroup": [
+                "image"
+              ]
+            }
+          ]
+        }
       }
     ]
   },
-
   "event": {
     "id": "event",
     "name": "Event",
@@ -331,7 +417,32 @@
         "type": "RichText",
         "required": false,
         "localized": false,
-        "validations": [],
+        "validations": [
+          {
+            "enabledMarks": [
+              "bold",
+              "italic",
+              "underline"
+            ],
+            "message": "Only bold, italic and underline are allowed"
+          },
+          {
+            "enabledNodeTypes": [
+              "heading-1",
+              "heading-2",
+              "heading-3",
+              "ordered-list",
+              "unordered-list",
+              "blockquote",
+              "hr",
+              "hyperlink"
+            ],
+            "message": "Only headings 1 to 3, lists, quotes, dividers and links to URLs are allowed"
+          },
+          {
+            "nodes": {}
+          }
+        ],
         "disabled": false,
         "omitted": false
       },
@@ -374,7 +485,9 @@
         "localized": false,
         "validations": [
           {
-            "linkMimetypeGroup": ["image"]
+            "linkMimetypeGroup": [
+              "image"
+            ]
           }
         ],
         "disabled": false,
@@ -396,13 +509,37 @@
         "type": "RichText",
         "required": false,
         "localized": false,
-        "validations": [],
+        "validations": [
+          {
+            "enabledMarks": [
+              "bold",
+              "italic",
+              "underline"
+            ],
+            "message": "Only bold, italic and underline are allowed"
+          },
+          {
+            "enabledNodeTypes": [
+              "heading-1",
+              "heading-2",
+              "heading-3",
+              "ordered-list",
+              "unordered-list",
+              "blockquote",
+              "hr",
+              "hyperlink"
+            ],
+            "message": "Only headings 1 to 3, lists, quotes, dividers and links to URLs are allowed"
+          },
+          {
+            "nodes": {}
+          }
+        ],
         "disabled": false,
         "omitted": false
       }
     ]
   },
-
   "galleryEvents": {
     "id": "galleryEvents",
     "name": "Gallery: Events",
@@ -432,14 +569,15 @@
           "linkType": "Entry",
           "validations": [
             {
-              "linkContentType": ["event"]
+              "linkContentType": [
+                "event"
+              ]
             }
           ]
         }
       }
     ]
   },
-
   "funFacts": {
     "id": "funFacts",
     "name": "Fun Facts",
@@ -472,7 +610,6 @@
       }
     ]
   },
-
   "form": {
     "id": "form",
     "name": "Form",
@@ -502,7 +639,9 @@
           "linkType": "Entry",
           "validations": [
             {
-              "linkContentType": ["row"]
+              "linkContentType": [
+                "row"
+              ]
             }
           ]
         }
@@ -543,7 +682,12 @@
         "localized": false,
         "validations": [
           {
-            "in": ["text", "email", "tel", "number"]
+            "in": [
+              "text",
+              "email",
+              "tel",
+              "number"
+            ]
           }
         ],
         "disabled": false,
@@ -653,7 +797,11 @@
         "localized": false,
         "validations": [
           {
-            "in": ["checkbox", "radio", "dropdown"]
+            "in": [
+              "checkbox",
+              "radio",
+              "dropdown"
+            ]
           }
         ],
         "disabled": false,
@@ -713,14 +861,17 @@
           "linkType": "Entry",
           "validations": [
             {
-              "linkContentType": ["input", "textarea", "select"]
+              "linkContentType": [
+                "input",
+                "textarea",
+                "select"
+              ]
             }
           ]
         }
       }
     ]
   },
-
   "pageIntro": {
     "id": "pageIntro",
     "name": "Page Intro",
@@ -753,7 +904,32 @@
         "type": "RichText",
         "required": true,
         "localized": false,
-        "validations": [],
+        "validations": [
+          {
+            "enabledMarks": [
+              "bold",
+              "italic",
+              "underline"
+            ],
+            "message": "Only bold, italic and underline are allowed"
+          },
+          {
+            "enabledNodeTypes": [
+              "heading-1",
+              "heading-2",
+              "heading-3",
+              "ordered-list",
+              "unordered-list",
+              "blockquote",
+              "hr",
+              "hyperlink"
+            ],
+            "message": "Only headings 1 to 3, lists, quotes, dividers and links to URLs are allowed"
+          },
+          {
+            "nodes": {}
+          }
+        ],
         "disabled": false,
         "omitted": false
       },
@@ -762,15 +938,38 @@
         "name": "Image",
         "type": "Link",
         "linkType": "Asset",
-        "required": true,
+        "required": false,
         "localized": false,
         "validations": [
           {
-            "linkMimetypeGroup": ["image"]
+            "linkMimetypeGroup": [
+              "image"
+            ]
           }
         ],
-        "disabled": false,
+        "disabled": true,
         "omitted": false
+      },
+      {
+        "id": "images",
+        "name": "Images",
+        "type": "Array",
+        "required": true,
+        "localized": false,
+        "validations": [],
+        "disabled": false,
+        "omitted": false,
+        "items": {
+          "type": "Link",
+          "linkType": "Asset",
+          "validations": [
+            {
+              "linkMimetypeGroup": [
+                "image"
+              ]
+            }
+          ]
+        }
       },
       {
         "id": "imageAlt",

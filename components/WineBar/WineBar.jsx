@@ -13,7 +13,7 @@ const richTextConfig = getParagraphRichTextConfig(styles.text);
 export default function WineBar({ menus, intro }) {
   return (
     <Wrapper>
-      <SplitSection image={intro?.image} priority imageWidth={715}>
+      <SplitSection images={intro?.images} priority imageWidth={715}>
         <div className={styles.content}>
           {intro?.heading && (
             <h1 className={styles.title}>{intro.heading}</h1>

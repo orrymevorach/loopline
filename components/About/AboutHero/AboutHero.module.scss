@@ -15,13 +15,7 @@
 }
 
 .text {
-  display: flex;
-  flex-direction: column;
-  gap: 26px;
-
-  p {
-    @include mixins.paragraph;
-  }
+  @include mixins.paragraph;
 }
 
 @media screen and (max-width: variables.$tablet) {

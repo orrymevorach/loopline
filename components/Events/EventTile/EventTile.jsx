@@ -1,7 +1,6 @@
 import Image from 'next/image';
 import Button from '@/components/shared/Button/Button';
 import RichText from '@/components/shared/RichText/RichText';
-import { inlineLinkRichTextConfig } from '@/components/shared/RichText/rich-text-config';
 import fallbackImage from 'public/event.jpg';
 import styles from './EventTile.module.scss';
 
@@ -41,7 +40,6 @@ export default function EventTile({ event }) {
             <summary className={styles.learnMore}>Learn more</summary>
             <RichText
               json={event.description}
-              config={inlineLinkRichTextConfig}
               classNames={styles.description}
             />
           </details>

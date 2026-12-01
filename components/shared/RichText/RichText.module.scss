@@ -1,32 +1,26 @@
 @use '@variables' as variables;
 @use '@mixins' as mixins;
 
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rich-text-gap, 16px);
+}
+
 .richText {
   @include mixins.paragraph;
-  i {
-    font-size: 18px !important;
-    // @include mixins.italic;
-  }
 }
 
-.margin {
-  margin-bottom: 10px;
+.bold {
+  font-weight: 700;
 }
 
-.link {
-  @include mixins.fontPrimary;
-  font-size: 13px;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
+.italic {
+  font-style: italic;
+}
+
+.underline {
   text-decoration: underline;
-  margin-top: 5px;
-  display: block;
-  &:active {
-    color: black;
-  }
-  &:hover {
-    text-decoration: none;
-  }
 }
 
 .inlineLink {
@@ -38,44 +32,48 @@
   }
 }
 
-.unorderedList {
-  list-style: disc;
-  font-size: 16px;
+.unorderedList,
+.orderedList {
+  @include mixins.paragraph;
   margin: 10px 0;
-  margin-left: 7px;
-  li {
-    margin: 5px 0px 5px 20px;
-    font-size: 16px;
-    padding-left: 5px;
-    list-style: none;
-    @include mixins.marker;
-  }
+  padding-left: 20px;
 }
 
-.underline {
-  text-decoration: underline;
+.unorderedList {
+  list-style: disc;
+}
+
+.orderedList {
+  list-style: decimal;
+}
+
+.quote {
+  border-left: 3px solid variables.$black;
+  padding-left: 16px;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid variables.$black;
+  margin: 0;
+  width: 100%;
 }
 
 .title {
   @include mixins.heading;
-  i {
-    line-height: normal;
-    // @include mixins.italicHeading;
-  }
 }
 
-.italic {
-  // @include mixins.italic;
+.subheading {
+  @include mixins.fontPrimary;
+  color: variables.$black;
+  font-size: 32px;
+  line-height: 38px;
+  margin: 0;
 }
 
 @media screen and (max-width: variables.$mobile) {
-  .link {
-    font-size: 14px;
-    padding: 8px 15px;
-    min-width: auto;
-    width: 140px;
-  }
-  .subHeading {
-    font-size: 25px;
+  .subheading {
+    font-size: 24px;
+    line-height: 30px;
   }
 }

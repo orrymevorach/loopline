@@ -8,7 +8,7 @@ import styles from './About.module.scss';
 export default function About({ about, staffMembers }) {
   return (
     <>
-      <AboutHero description={about?.description} image={about?.image} />
+      <AboutHero description={about?.description} images={about?.images} />
       <StaffMembers staffMembers={staffMembers} />
       <ContactForm />
       <div className={styles.imageContainer}>

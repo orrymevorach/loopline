@@ -3,7 +3,6 @@ import Button from '@/components/shared/Button/Button';
 import styles from './NextEvent.module.scss';
 import SplitSection from '@/components/shared/SplitSection/SplitSection';
 import RichText from '@/components/shared/RichText/RichText';
-import { inlineLinkRichTextConfig } from '@/components/shared/RichText/rich-text-config';
 import fallbackImage from 'public/event.jpg';
 
 export default function NextEvent({ event }) {
@@ -14,7 +13,7 @@ export default function NextEvent({ event }) {
   return (
     <section className={styles.section}>
       <SplitSection
-        image={image}
+        images={[image]}
         imageWidth={500}
         alignItems='center'
         justifyContent='center'
@@ -27,11 +26,7 @@ export default function NextEvent({ event }) {
           <h2 className={styles.title}>{event.name}</h2>
           <div className={styles.description}>
             {event.shortenedDescriptionSummary && (
-              <RichText
-                json={event.shortenedDescriptionSummary}
-                config={inlineLinkRichTextConfig}
-                classNames={styles.eventText}
-              />
+              <RichText json={event.shortenedDescriptionSummary} />
             )}
           </div>
           <div className={styles.buttons}>
