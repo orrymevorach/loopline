@@ -14,6 +14,7 @@ export default function About({ about, staffMembers }) {
       <div className={styles.imageContainer}>
         <Image
           src={image.src}
+          alt='A glass of wine beside a plate of toasted bread topped with tartare at Loopline'
           className={styles.image}
           width={image.width}
           height={image.height}

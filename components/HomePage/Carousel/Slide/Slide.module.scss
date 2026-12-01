@@ -49,9 +49,6 @@
 }
 
 .content {
-  // Keep the wider block spacing the slide heading had before the RichText
-  // default gap shrank to 16px, in case a heading ever spans multiple blocks.
-  --rich-text-gap: 26px;
   bottom: 35px;
   left: 50px;
   position: absolute;
